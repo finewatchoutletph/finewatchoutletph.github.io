@@ -13,6 +13,7 @@
   --line: #e9e1db;
   --oos: #9a8f8a;
   --sale: #b5452f;         /* terracotta for SALE tags */
+  --rare: #8a6a1f;         /* antique gold for RARE STOCK tags */
 
   --font-display: "Bricolage Grotesque", "Arial Black", sans-serif;
   --font-body: "Montserrat", "Segoe UI", Arial, sans-serif;
@@ -247,6 +248,7 @@ body:has(#instock:checked) .card.is-oos { display: none; }
 }
 .badge-oos { background: var(--brown); color: var(--white); }
 .badge-transit { background: var(--taupe); color: var(--brown); }   /* ordered, on its way */
+.badge-rare { background: var(--rare); color: var(--white); }       /* limited pieces */
 .card .note { margin: 2px 0 0; font-size: .78rem; line-height: 1.35; color: var(--brown-soft); font-style: italic; }
 .card.is-oos .card-media img { opacity: .5; filter: grayscale(.35); }
 .card.is-oos .price { color: var(--oos); font-weight: 700; }
