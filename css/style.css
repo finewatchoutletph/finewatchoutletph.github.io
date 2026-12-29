@@ -249,6 +249,9 @@ body:has(#instock:checked) .card.is-oos { display: none; }
 .badge-oos { background: var(--brown); color: var(--white); }
 .badge-transit { background: var(--taupe); color: var(--brown); }   /* ordered, on its way */
 .badge-rare { background: var(--rare); color: var(--white); }       /* limited pieces */
+.badge-last { background: var(--rare); color: var(--white); }       /* only one piece left */
+.badges { position: absolute; top: 12px; left: 12px; z-index: 2; display: flex; flex-direction: column; align-items: flex-start; gap: 5px; }
+.badges .badge { position: static; }
 .card .note { margin: 2px 0 0; font-size: .78rem; line-height: 1.35; color: var(--brown-soft); font-style: italic; }
 .card.is-oos .card-media img { opacity: .5; filter: grayscale(.35); }
 .card.is-oos .price { color: var(--oos); font-weight: 700; }
@@ -260,6 +263,7 @@ body:has(#instock:checked) .card.is-oos { display: none; }
   .card h4 { font-size: .8rem; }
   .price { font-size: .95rem; }
   .badge { top: 8px; left: 8px; font-size: .62rem; padding: 3px 8px; }
+  .badges { top: 8px; left: 8px; gap: 4px; }
   .toolbar { margin-bottom: 36px; }
 }
 
